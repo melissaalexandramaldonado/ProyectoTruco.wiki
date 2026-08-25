@@ -93,12 +93,26 @@ Mejor racha de victorias.
 Historial de partidas disputadas.
 Configuración seleccionada por el jugador.
 
-┌──────────────────────┬─────────┬───────┬──────────────────────────────────────────────┐
-│ Campo                │ Tipo    │ Clave │ Descripción                                  │
-├──────────────────────┼─────────┼───────┼──────────────────────────────────────────────┤
-│ id_jugador           │ INTEGER │ PK    │ Identificador único del jugador             │
-│ nombre               │ TEXT    │ —     │ Nombre del jugador                          │
-└──────────────────────┴─────────┴───────┴──────────────────────────────────────────────┘
+<table>
+<tr>
+<th>Campo</th>
+<th>Tipo</th>
+<th>Clave</th>
+<th>Descripción</th>
+</tr>
+<tr>
+<td>id_jugador</td>
+<td>INTEGER</td>
+<td>PK</td>
+<td>Identificador único del jugador</td>
+</tr>
+<tr>
+<td>nombre</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Nombre del jugador</td>
+</tr>
+</table>
 
 TABLA: Partidas
 
