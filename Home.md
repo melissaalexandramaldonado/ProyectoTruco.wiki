@@ -116,57 +116,203 @@ Configuración seleccionada por el jugador.
 
 TABLA: Partidas
 
-┌──────────────────────┬─────────┬───────┬──────────────────────────────────────────────┐
-│ Campo                │ Tipo    │ Clave │ Descripción                                  │
-├──────────────────────┼─────────┼───────┼──────────────────────────────────────────────┤
-│ id_partida           │ INTEGER │ PK    │ Identificador único de la partida            │
-│ id_jugador           │ INTEGER │ FK    │ Jugador que disputó la partida               │
-│ fecha                │ TEXT    │ —     │ Fecha de la partida                          │
-│ resultado            │ TEXT    │ —     │ Resultado de la partida                      │
-│ puntaje_jugador      │ INTEGER │ —     │ Puntaje obtenido por el jugador              │
-│ puntaje_ia           │ INTEGER │ —     │ Puntaje obtenido por la IA                   │
-│ dificultad           │ TEXT    │ —     │ Dificultad utilizada                         │
-└──────────────────────┴─────────┴───────┴──────────────────────────────────────────────┘
+<table>
+<tr>
+<th>Campo</th>
+<th>Tipo</th>
+<th>Clave</th>
+<th>Descripción</th>
+</tr>
+<tr>
+<td>id_partida</td>
+<td>INTEGER</td>
+<td>PK</td>
+<td>Identificador único de la partida</td>
+</tr>
+<tr>
+<td>id_jugador</td>
+<td>INTEGER</td>
+<td>FK</td>
+<td>Jugador que disputó la partida</td>
+</tr>
+<tr>
+<td>fecha</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Fecha de la partida</td>
+</tr>
+<tr>
+<td>resultado</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Resultado de la partida</td>
+</tr>
+<tr>
+<td>puntaje_jugador</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Puntaje obtenido por el jugador</td>
+</tr>
+<tr>
+<td>puntaje_IA</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Puntaje obtenido por la IA</td>
+</tr>
+<tr>
+<td>dificultad</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Dificultad utilizada</td>
+</tr>
+</table>
 
 TABLA: EstadisticasJugador
 
-┌──────────────────────┬─────────┬───────┬──────────────────────────────────────────────┐
-│ Campo                │ Tipo    │ Clave │ Descripción                                  │
-├──────────────────────┼─────────┼───────┼──────────────────────────────────────────────┤
-│ id_estadistica       │ INTEGER │ PK    │ Identificador de la estadística              │
-│ id_jugador           │ INTEGER │ FK    │ Jugador al que pertenecen las estadísticas  │
-│ partidas_jugadas     │ INTEGER │ —     │ Cantidad de partidas jugadas                 │
-│ partidas_ganadas     │ INTEGER │ —     │ Cantidad de partidas ganadas                 │
-│ partidas_perdidas    │ INTEGER │ —     │ Cantidad de partidas perdidas                │
-│ truco                │ INTEGER │ —     │ Cantidad de veces que cantó Truco             │
-│ envido               │ INTEGER │ —     │ Cantidad de veces que cantó Envido            │
-│ ultra_envido         │ INTEGER │ —     │ Cantidad de veces que utilizó Ultra Envido   │
-│ vale_6               │ INTEGER │ —     │ Cantidad de veces que utilizó Vale 6         │
-│ mejor_racha          │ INTEGER │ —     │ Mejor racha de victorias                     │
-└──────────────────────┴─────────┴───────┴──────────────────────────────────────────────┘
+<table>
+<tr>
+<th>Campo</th>
+<th>Tipo</th>
+<th>Clave</th>
+<th>Descripción</th>
+</tr>
+<tr>
+<td>id_estadistica</td>
+<td>INTEGER</td>
+<td>PK</td>
+<td>Identificador de la estadística</td>
+</tr>
+<tr>
+<td>id_jugador</td>
+<td>INTEGER</td>
+<td>FK</td>
+<td>Jugador al que pertenecen las estadísticas</td>
+</tr>
+<tr>
+<td>partidas_jugadas</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Cantidad de partidas jugadas</td>
+</tr>
+<tr>
+<td>partidas_ganadas</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Cantidad de partidas ganadas</td>
+</tr>
+<tr>
+<td>partidas_perdidas</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Cantidad de partidas perdidas</td>
+</tr>
+<tr>
+<td>truco</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Cantidad de veces que cantó Truco</td>
+</tr>
+<tr>
+<td>envido</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Cantidad de veces que cantó Envido</td>
+</tr>
+<tr>
+<td>ultra_envido</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Cantidad de veces que utilizó Ultra Envido</td>
+</tr>
+<tr>
+<td>vale_6</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Cantidad de veces que utilizó Vale 6</td>
+</tr>
+<tr>
+<td>mejor_racha</td>
+<td>INTEGER</td>
+<td>—</td>
+<td>Mejor racha de victorias</td>
+</tr>
+</table>
 
 TABLA: HistorialCantos
 
-┌──────────────────────┬─────────┬───────┬──────────────────────────────────────────────┐
-│ Campo                │ Tipo    │ Clave │ Descripción                                  │
-├──────────────────────┼─────────┼───────┼──────────────────────────────────────────────┤
-│ id_canto             │ INTEGER │ PK    │ Identificador del canto                      │
-│ id_partida           │ INTEGER │ FK    │ Partida en la que se realizó                 │
-│ tipo_canto           │ TEXT    │ —     │ Tipo de canto realizado                      │
-│ jugador              │ TEXT    │ —     │ Jugador o IA que realizó el canto             │
-└──────────────────────┴─────────┴───────┴──────────────────────────────────────────────┘
+<table>
+<tr>
+<th>Campo</th>
+<th>Tipo</th>
+<th>Clave</th>
+<th>Descripción</th>
+</tr>
+<tr>
+<td>id_canto</td>
+<td>INTEGER</td>
+<td>PK</td>
+<td>Identificador del canto</td>
+</tr>
+<tr>
+<td>id_partida</td>
+<td>INTEGER</td>
+<td>FK</td>
+<td>Partida en la que se realizó</td>
+</tr>
+<tr>
+<td>tipo_canto</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Tipo de canto realizado</td>
+</tr>
+<tr>
+<td>jugador</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Jugador o IA que realizó el canto</td>
+</tr>
+</table>
 
 TABLA: Configuracion
 
-┌──────────────────────┬─────────┬───────┬──────────────────────────────────────────────┐
-│ Campo                │ Tipo    │ Clave │ Descripción                                  │
-├──────────────────────┼─────────┼───────┼──────────────────────────────────────────────┤
-│ id_configuracion     │ INTEGER │ PK    │ Identificador de configuración               │
-│ id_jugador           │ INTEGER │ FK    │ Jugador asociado                             │
-│ dificultad           │ TEXT    │ —     │ Dificultad seleccionada                      │
-│ tema_mesa            │ TEXT    │ —     │ Diseño de mesa seleccionado                  │
-│ mazo                 │ TEXT    │ —     │ Diseño de cartas seleccionado                │
-└──────────────────────┴─────────┴───────┴──────────────────────────────────────────────┘
+<table>
+<tr>
+<th>Campo</th>
+<th>Tipo</th>
+<th>Clave</th>
+<th>Descripción</th>
+</tr>
+<tr>
+<td>id_configuracion</td>
+<td>INTEGER</td>
+<td>PK</td>
+<td>Identificador de configuración</td>
+</tr>
+<tr>
+<td>id_jugador</td>
+<td>INTEGER</td>
+<td>FK</td>
+<td>Jugador asociado</td>
+</tr>
+<tr>
+<td>dificultad</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Dificultad seleccionada</td>
+</tr>
+<tr>
+<td>tema_mesa</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Diseño de mesa seleccionado</td>
+</tr>
+<tr>
+<td>mazo</td>
+<td>TEXT</td>
+<td>—</td>
+<td>Diseño de cartas seleccionado</td>
+</tr>
+</table>
 
 Relaciones
 
@@ -289,9 +435,9 @@ El puntaje actual de la IA.
 El puntaje actual del jugador.
 El mazo de descarte en el centro.
 Las cartas activas en la mano del usuario ubicadas en la parte inferior.
-Referencia visual del tablero
+Referencia visual del tablero:
 
-Insertar aquí la imagen/boceto original del tablero incluido en la propuesta aprobada.
+<img width="1361" height="799" alt="image" src="https://github.com/user-attachments/assets/565ced36-0623-4371-90ed-2d14b6dcfc59" />
 
 La imagen se utiliza como referencia para la distribución general de los elementos de la interfaz.
 
@@ -307,7 +453,8 @@ Las cartas contarán con ilustraciones detalladas para distinguir fácilmente lo
 
 Referencia visual del diseño
 
-Insertar aquí la imagen/boceto original del diseño de cartas y tablero incluido en la propuesta aprobada.
+<img width="462" height="253" alt="image" src="https://github.com/user-attachments/assets/9835aeed-9aab-4fb1-a271-98b8b14c16c9" />
+
 
 La imagen se utiliza como referencia para la estética visual del proyecto.
 
