@@ -437,7 +437,7 @@ El mazo de descarte en el centro.
 Las cartas activas en la mano del usuario ubicadas en la parte inferior.
 Referencia visual del tablero:
 
-<img width="415" height="470" alt="image" src="https://github.com/user-attachments/assets/20dca8d7-b96a-4a7c-af81-5fdd2789e4f8" />
+<img width="462" height="253" alt="image" src="https://github.com/user-attachments/assets/9835aeed-9aab-4fb1-a271-98b8b14c16c9" />
 
 La imagen se utiliza como referencia para la distribución general de los elementos de la interfaz.
 
@@ -453,7 +453,7 @@ Las cartas contarán con ilustraciones detalladas para distinguir fácilmente lo
 
 Referencia visual del diseño
 
-<img width="462" height="253" alt="image" src="https://github.com/user-attachments/assets/9835aeed-9aab-4fb1-a271-98b8b14c16c9" />
+<img width="415" height="470" alt="image" src="https://github.com/user-attachments/assets/20dca8d7-b96a-4a7c-af81-5fdd2789e4f8" />
 
 
 La imagen se utiliza como referencia para la estética visual del proyecto.
