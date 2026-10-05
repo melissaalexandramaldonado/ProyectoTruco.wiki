@@ -9,7 +9,6 @@ Integrantes del grupo de trabajo: Melissa Alexandra Maldonado y Tomás Lautaro O
 
 **### 1     Introducción**
 
-
 El presente proyecto consiste en el desarrollo de una adaptación digital del clásico Truco Argentino, implementada como un videojuego 2D para PC. El juego estará orientado a una modalidad singleplayer local, donde un usuario competirá contra una inteligencia artificial. La interacción se realizará mediante una interfaz gráfica tipo mesa, utilizando el mouse para seleccionar cartas y realizar distintas acciones del juego. Además de incorporar las reglas tradicionales del Truco, se incluirán variantes originales desarrolladas por el equipo, como el "Ultra Envido" y el "Vale 6". Este proyecto permitirá aplicar conocimientos de Programación Orientada a Objetos, lógica algorítmica y bases de datos SQL adquiridos durante la cursada. 
 
 **### 1.1    Objetivo**
@@ -23,6 +22,7 @@ A través de este trabajo se busca aplicar de manera práctica los conocimientos
 El alcance del proyecto involucra la creación del videojuego utilizando las tecnologías e interfaces mencionadas, teniendo en cuenta el desarrollo de la lógica de cartas y una modalidad enfocada en el Singleplayer (Un jugador), que se enfrenta a la computadora. En términos de contenido, modos y funcionalidades, el alcance se define de esta manera:
 
 **### 1.2.1 Alcance Mínimo: **
+
 El juego funcionará de manera local en una misma PC, donde el usuario jugará contra un oponente controlado por Inteligencia Artificial (IA) con lógica algorítmica básica de descarte y canto. Esta versión contemplará el flujo completo de una partida convencional a 15 o 30 puntos, tomando en cuenta la gestión automatizada del reparto de cartas, el reconocimiento de quién es "mano" y quién es "pie", y las tres rondas clásicas de juego.
 A nivel visual y de mecánicas, se implementará la interfaz gráfica en 2D mediante LibGDX, permitiendo usar el mouse para seleccionar y tirar las cartas en pantalla, un menú interactivo y un contador de puntos dinámico. El sistema procesará matemáticamente la jerarquía estándar del truco (desde el As de Espadas hasta el 4), el cálculo automático de los puntos del Envido tradicional y los cantos clásicos (Envido, Real Envido, Falta Envido, Truco, Retruco, Vale 4). También integrará las dos variantes especiales del equipo: el "Ultra Envido" (que valdrá 7 puntos) y la apuesta del "Vale 6" (que valdrá 6 puntos).
 Asimismo, el alcance mínimo incluirá la implementación de una base de datos SQL local destinada al almacenamiento de estadísticas básicas (partidas jugadas, ganadas y perdidas) y un historial simple de las partidas disputadas. 
@@ -30,6 +30,7 @@ Aclaración sobre la mecánica del Ultra Envido:
  El "Ultra Envido" funciona como un canto de retruco para los tantos y otorga un valor fijo de 7 puntos directos a la mesa. Por lo tanto, solo podrá ser cantado si la suma de las apuestas acumuladas anteriores es estrictamente menor a 7 puntos (por ejemplo: tras un Envido, un Envido-Envido, o un Envido-Real Envido). Si el oponente realiza una combinación que ya iguale o supere los 7 puntos (como la sucesión Envido-Envido-Real Envido que ya suma 7), el "Ultra Envido" quedará deshabilitado por lógica de juego, ya que no representaría un aumento en la apuesta actual. 
 
 **### 1.2.2 Alcance deseable**
+
 Si el desarrollo del proyecto avanza según lo planificado, se intentarán implementar funcionalidades adicionales que enriquecerán la experiencia del usuario:
 Incorporación de múltiples niveles de dificultad para la inteligencia artificial.
 Personalización avanzada de cartas y mesas de juego.
@@ -62,6 +63,7 @@ HistorialCantos.
 Configuracion.
 
 **### 1.4 Temas a investigar**
+
 Eje de Interfaz y Motor Gráfico
 
 Framework LibGDX y Ciclo de vida: Estudio de la arquitectura del framework, centrándose en la clase ApplicationListener y la implementación de Screen para lograr transiciones limpias entre el menú principal y el tablero de juego.
@@ -97,12 +99,18 @@ Eje de Base de Datos
 ○ Guardado y recuperación del historial de partidas. 
 
 **### 2    Descripción de la propuesta**
+
 ### **2.1 Concepto y Estructura del Juego**
+
  El proyecto consiste en el desarrollo de un videojuego interactivo de cartas basado en el Truco Argentino, diseñado exclusivamente para un solo jugador en entorno de escritorio (PC). La experiencia de juego se dividirá en dos pantallas principales controladas mediante el sistema de pantallas (Screens) del motor gráfico:
+
 ### **2.2 Pantallas principales**
-**### 2.2.1 Menú Principal**
+
+### ** 2.2.1 Menú Principal**
 Una pantalla inicial interactiva donde el usuario podrá iniciar una nueva partida. Además, si el tiempo de desarrollo lo permite, se incorporarán opciones adicionales de personalización visual y selección del nivel de dificultad de la inteligencia artificial. 
+
 **### 2.2.2 Tablero de Juego (Mesa)**
+
  El entorno principal donde se desarrollará la partida. En esta pantalla se mostrarán de forma dinámica el puntaje actual de la IA y del jugador, el mazo de descarte en el centro y las cartas activas en la mano del usuario ubicadas en la parte inferior.
 
 <img width="229" height="512" alt="imageen 2" src="https://github.com/user-attachments/assets/b19d324a-3d4f-47a4-b7e2-35f8841262be" />
@@ -111,7 +119,9 @@ Una pantalla inicial interactiva donde el usuario podrá iniciar una nueva parti
 Referencia visual de la estructura general del tablero de juego.
 La imagen se utiliza únicamente como inspiración para la distribución de los elementos de la interfaz.
 Fuente: Captura obtenida de la aplicación Truco Blyts. 
+
 **### 2.3 Aspecto gráfico **
+
  El juego se presentará utilizando una perspectiva cenital (top-down view), similar a la disposición clásica de los juegos de cartas digitales, permitiendo al usuario observar todo el tablero desde arriba. Los gráficos se diseñarán bajo una estética Pixel Art en 2D en alta definición, buscando un aspecto visual limpio pero con estilo retro (estilo arcade). Las cartas contarán con ilustraciones detalladas para distinguir fácilmente los palos (Espada, Basto, Oro y Copa) y se aplicarán texturas optimizadas para que el renderizado de la mesa sea fluido.
 
 <img width="166" height="296" alt="imag 1" src="https://github.com/user-attachments/assets/ee7e5a29-6295-4999-8869-b53772595232" />
@@ -125,6 +135,7 @@ https://www.youtube.com/shorts/25BilyYZurI
 
 
 **### 2.4 Controles e interacción**
+
 Toda la interacción del usuario se realizará mediante el uso del mouse. El jugador podrá seleccionar sus cartas en mano pasando el cursor por encima y hacer clic para tirarlas al centro de la mesa.
 La interfaz gráfica contará con botones interactivos en pantalla para realizar los cantos tradicionales y las variantes exclusivas creadas por el equipo (Ultra Envido y Vale 6).
 La interfaz dispondrá además de botones específicos para:
@@ -135,16 +146,22 @@ Irse al mazo.
 Iniciar una nueva mano.
 Volver al menú principal.
 El sistema gestionará de manera automática los turnos, bloqueando las acciones del usuario cuando sea el momento de jugar de la computadora y liberándolas cuando el jugador deba tomar una decisión, garantizando un flujo de juego ordenado y ágil.
+
 ### **2.5 Inteligencia artificial rival **
+
 La inteligencia artificial (IA) será la encargada de controlar al oponente del jugador durante toda la partida. Su comportamiento estará basado en algoritmos probabilísticos y en la evaluación del valor de las cartas disponibles en su mano.
 Para la toma de decisiones se utilizará la clase Random de Java, permitiendo que la computadora analice diferentes situaciones de juego y determine, según probabilidades previamente definidas, si debe aceptar o rechazar apuestas, cantar Truco o Envido, jugar una carta específica o irse al mazo.
 Además, la IA respetará las condiciones propias de un entorno de información oculta, evitando acceder a las cartas del jugador y simulando un comportamiento similar al de un jugador humano real.
+
 **### 2.6 Reglas especiales**
+
 Además de las reglas tradicionales del Truco Argentino, el proyecto incorporará dos mecánicas originales desarrolladas por el equipo: el "Ultra Envido" y el "Vale 6".
 El "Ultra Envido" funcionará como una ampliación del sistema clásico de apuestas del Envido, otorgando un valor fijo de siete puntos. Este canto solo podrá realizarse cuando la suma de las apuestas previas sea inferior a siete puntos.
 Por otro lado, el "Vale 6" actuará como una extensión del sistema de apuestas del Truco, permitiendo elevar aún más el valor de la mano cuando ambos jugadores decidan continuar la apuesta.
 Estas variantes buscarán aportar una mayor profundidad estratégica y diferenciar el proyecto de otras adaptaciones digitales existentes del Truco Argentino.
+
 **### 2.7 Base de datos**
+
 El sistema incorporará una base de datos SQL local con el objetivo de almacenar información persistente del usuario. La comunicación entre el videojuego y la base de datos se realizará mediante JDBC (Java Database Connectivity).
 La base de datos permitirá guardar información relevante, como el nombre del jugador, las partidas jugadas, las victorias y derrotas obtenidas, el nivel de dificultad seleccionado, la cantidad de veces que se realizaron determinados cantos y otras estadísticas relacionadas con el desempeño del usuario.
 Asimismo, el sistema almacenará configuraciones visuales seleccionadas por el jugador y el historial de partidas disputadas, permitiendo mantener la información incluso después de cerrar el juego.
@@ -171,8 +188,8 @@ Tomás Ortega se encargará principalmente de la lógica del juego, la inteligen
 Ambos integrantes participarán conjuntamente en las pruebas, documentación y corrección de errores.
 
 
-
 **### 3 Aportes**
+
 En esta sección se enumeran las mejoras y las ideas innovadoras que aporta el proyecto en comparación con los juegos de Truco convencionales existentes:
 1. Variantes originales en las apuestas: El principal aporte innovador del juego es la inclusión del "Ultra Envido" y el "Vale 6". Estas mecánicas, desarrolladas por el equipo, introducen nuevas posibilidades estratégicas dentro del juego tradicional. El Ultra Envido obliga al jugador a considerar el valor acumulado de las apuestas previas antes de utilizarlo, mientras que el Vale 6 permite aumentar aún más el valor de una mano.
 2. Desafío progresivo contra la máquina: Como funcionalidad deseable, el proyecto podría incorporar un sistema de cuatro niveles de dificultad (Fácil, Normal, Difícil e Imposible). Esto permitirá que los jugadores principiantes puedan aprender progresivamente las reglas del juego, mientras que los jugadores experimentados encontrarán un desafío mayor frente a una inteligencia artificial capaz de tomar decisiones más complejas.
