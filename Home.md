@@ -1,3 +1,9 @@
+Propuesta de tema Laboratorio y Programación 5to año
+
+Tema: Truco Argentino en 2D
+
+Integrantes del grupo de trabajo: Melissa Alexandra Maldonado y Tomás Lautaro Ortega
+
 1     Introducción
 
 El presente proyecto consiste en el desarrollo de una adaptación digital del clásico Truco Argentino, implementada como un videojuego 2D para PC. El juego estará orientado a una modalidad singleplayer local, donde un usuario competirá contra una inteligencia artificial. La interacción se realizará mediante una interfaz gráfica tipo mesa, utilizando el mouse para seleccionar cartas y realizar distintas acciones del juego. Además de incorporar las reglas tradicionales del Truco, se incluirán variantes originales desarrolladas por el equipo, como el "Ultra Envido" y el "Vale 6". Este proyecto permitirá aplicar conocimientos de Programación Orientada a Objetos, lógica algorítmica y bases de datos SQL adquiridos durante la cursada. 
@@ -120,7 +126,7 @@ Iniciar una nueva mano.
 Volver al menú principal.
 El sistema gestionará de manera automática los turnos, bloqueando las acciones del usuario cuando sea el momento de jugar de la computadora y liberándolas cuando el jugador deba tomar una decisión, garantizando un flujo de juego ordenado y ágil.
 2.5 Inteligencia artificial rival 
-La  inteligencia artificial (IA) será la encargada de controlar al oponente del jugador durante toda la partida. Su comportamiento estará basado en algoritmos probabilísticos y en la evaluación del valor de las cartas disponibles en su mano.
+La inteligencia artificial (IA) será la encargada de controlar al oponente del jugador durante toda la partida. Su comportamiento estará basado en algoritmos probabilísticos y en la evaluación del valor de las cartas disponibles en su mano.
 Para la toma de decisiones se utilizará la clase Random de Java, permitiendo que la computadora analice diferentes situaciones de juego y determine, según probabilidades previamente definidas, si debe aceptar o rechazar apuestas, cantar Truco o Envido, jugar una carta específica o irse al mazo.
 Además, la IA respetará las condiciones propias de un entorno de información oculta, evitando acceder a las cartas del jugador y simulando un comportamiento similar al de un jugador humano real.
 2.6 Reglas especiales
