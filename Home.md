@@ -6,6 +6,7 @@ Integrantes del grupo de trabajo: Melissa Alexandra Maldonado y Tomás Lautaro O
 
 1     Introducción
 
+
 El presente proyecto consiste en el desarrollo de una adaptación digital del clásico Truco Argentino, implementada como un videojuego 2D para PC. El juego estará orientado a una modalidad singleplayer local, donde un usuario competirá contra una inteligencia artificial. La interacción se realizará mediante una interfaz gráfica tipo mesa, utilizando el mouse para seleccionar cartas y realizar distintas acciones del juego. Además de incorporar las reglas tradicionales del Truco, se incluirán variantes originales desarrolladas por el equipo, como el "Ultra Envido" y el "Vale 6". Este proyecto permitirá aplicar conocimientos de Programación Orientada a Objetos, lógica algorítmica y bases de datos SQL adquiridos durante la cursada. 
 
 1.1    Objetivo
@@ -101,11 +102,15 @@ Una pantalla inicial interactiva donde el usuario podrá iniciar una nueva parti
 2.2.2 Tablero de Juego (Mesa)
  El entorno principal donde se desarrollará la partida. En esta pantalla se mostrarán de forma dinámica el puntaje actual de la IA y del jugador, el mazo de descarte en el centro y las cartas activas en la mano del usuario ubicadas en la parte inferior.
 
+https://keep.google.com/u/0/media/v2/1LysdhOZjnyv4ZjvQBGOwv76fpDbOvgH7lr58647xIsMdLkg_ZLP62d7twKkh/1GtlVOUENPy9OusBlk7KCsYkwl7aEMYIFX_PfUXH0XqO4Z6etvhcIA93rJBdK?sz=512&accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp
+
 Referencia visual de la estructura general del tablero de juego.
 La imagen se utiliza únicamente como inspiración para la distribución de los elementos de la interfaz.
 Fuente: Captura obtenida de la aplicación Truco Blyts. 
 2.3 Aspecto gráfico 
  El juego se presentará utilizando una perspectiva cenital (top-down view), similar a la disposición clásica de los juegos de cartas digitales, permitiendo al usuario observar todo el tablero desde arriba. Los gráficos se diseñarán bajo una estética Pixel Art en 2D en alta definición, buscando un aspecto visual limpio pero con estilo retro (estilo arcade). Las cartas contarán con ilustraciones detalladas para distinguir fácilmente los palos (Espada, Basto, Oro y Copa) y se aplicarán texturas optimizadas para que el renderizado de la mesa sea fluido.
+
+https://keep.google.com/u/0/media/v2/1EQH795kULztZzd3AZ3bfmt7L90hLtUMOU9Ij7cXCp4kVEyTqy-hDmGf4haHe/1MrXszOetUEYzt3b6a_8Of8VCuo8VaTM0V24m92FBqcLGstCLLj44NDZbJBab?sz=512&accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp
 
 Referencia visual del diseño de cartas y tablero de juego.
  La imagen se utiliza únicamente como inspiración para la estética visual del proyecto.
