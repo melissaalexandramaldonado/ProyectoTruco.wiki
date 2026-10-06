@@ -166,6 +166,74 @@ El sistema incorporará una base de datos SQL local con el objetivo de almacenar
 La base de datos permitirá guardar información relevante, como el nombre del jugador, las partidas jugadas, las victorias y derrotas obtenidas, el nivel de dificultad seleccionado, la cantidad de veces que se realizaron determinados cantos y otras estadísticas relacionadas con el desempeño del usuario.
 Asimismo, el sistema almacenará configuraciones visuales seleccionadas por el jugador y el historial de partidas disputadas, permitiendo mantener la información incluso después de cerrar el juego.
 
+Motor de base de datos
+Se utilizará SQLite como motor de base de datos y JDBC para conectar la aplicación desarrollada en Java con SQLite.
+SQLite permite almacenar la información del juego sin necesidad de utilizar un servidor externo.
+
+Información que se almacenará
+La base de datos permitirá almacenar:
+
+Nombre del jugador.
+Partidas realizadas.
+Partidas ganadas y perdidas.
+Dificultad seleccionada.
+Resultado de cada partida.
+Puntajes del jugador y de la IA.
+
+Historial de cantos realizados.
+
+Configuración de sonido y volumen.
+
+Tablas
+
+Jugadores
+Campo           Tipo        Clave
+id_jugador      INTEGER     PK
+nombre          TEXT
+
+Partidas
+Campo           Tipo        Clave
+id_partida      INTEGER     PK
+id_jugador      INTEGER     FK
+fecha           TEXT
+dificultad      TEXT
+resultado       TEXT
+puntos_jugador  INTEGER
+puntos_ia       INTEGER
+
+Nota: id_jugador referencia a Jugadores(id_jugador).
+
+EstadisticasJugador
+Campo             Tipo        Clave
+id_estadistica    INTEGER     PK
+id_jugador        INTEGER     FK
+partidas_jugadas  INTEGER
+partidas_ganadas  INTEGER
+partidas_perdidas INTEGER
+
+Nota: id_jugador referencia a Jugadores(id_jugador).
+
+HistorialCantos
+Campo           Tipo        Clave
+id_canto        INTEGER     PK
+id_partida      INTEGER     FK
+jugador         TEXT
+canto           TEXT
+respuesta       TEXT
+
+Nota: id_partida referencia a Partidas(id_partida).
+
+Configuracion
+Campo             Tipo        Clave
+id_configuracion  INTEGER     PK
+volumen           INTEGER
+sonido_activado   INTEGER
+
+Relaciones
+
+Jugadores tiene una relación 1 a N con Partidas.
+Jugadores tiene una relación 1:1 con EstadisticasJugador.
+Partidas tiene una relación 1 a N con HistorialCantos.
 
 **### 2.8 Tácticas de trabajo**
 Durante el desarrollo del proyecto se planificará una separación clara entre la lógica del juego y la interfaz gráfica. Una parte del código se encargará exclusivamente de los gráficos y la visualización, mientras que otra gestionará la lógica matemática de las cartas, los puntos y las reglas del Truco. Esta organización permitirá realizar modificaciones visuales sin afectar el funcionamiento interno del juego.
